@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T09:45:33.714054+00:00",
+  "updated_at": "2026-11-29T09:47:17.438483+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -427,6 +427,22 @@
             "status": "success",
             "file_path": "output/posts/2026-11-28-05c18b5c15a7.md",
             "slug": "2026-11-28-05c18b5c15a7",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-29T09:47:17.438177+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-11-29-be45d236d207.md",
+            "slug": "2026-11-29-be45d236d207",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -4212,6 +4228,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-11-28T09:45:33.714046+00:00",
+        "error": null
+      }
+    },
+    "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438393+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438403+00:00",
+        "error": null
+      }
+    },
+    "https://blog.jsbarretto.com/post/understanding": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438407+00:00",
+        "error": null
+      }
+    },
+    "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438411+00:00",
+        "error": null
+      }
+    },
+    "https://tinysfo.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438416+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/pocketbase/pocketbase/issues/7872": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438420+00:00",
+        "error": null
+      }
+    },
+    "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438428+00:00",
+        "error": null
+      }
+    },
+    "https://www.attentionshoppers.net/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438432+00:00",
+        "error": null
+      }
+    },
+    "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438436+00:00",
+        "error": null
+      }
+    },
+    "https://adamgreenough.net/blog/wordpress-php-versions": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438439+00:00",
+        "error": null
+      }
+    },
+    "https://archive95.net/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438443+00:00",
+        "error": null
+      }
+    },
+    "https://remy.wang/blog/lua-ql.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438446+00:00",
+        "error": null
+      }
+    },
+    "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438449+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2609.37693": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438453+00:00",
+        "error": null
+      }
+    },
+    "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438456+00:00",
+        "error": null
+      }
+    },
+    "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438459+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/petabyt/clanker-rkqemu": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438463+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/dwmkerr/hacker-laws": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438466+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2611.00301": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438470+00:00",
+        "error": null
+      }
+    },
+    "https://dingdonghero.com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-29T09:47:17.438474+00:00",
         "error": null
       }
     }
