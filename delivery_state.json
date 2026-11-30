@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:47:17.438483+00:00",
+  "updated_at": "2026-11-30T10:56:40.525753+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -443,6 +443,22 @@
             "status": "success",
             "file_path": "output/posts/2026-11-29-be45d236d207.md",
             "slug": "2026-11-29-be45d236d207",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-30T10:56:40.525441+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-11-30-eb536850379d.md",
+            "slug": "2026-11-30-eb536850379d",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -4368,6 +4384,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-11-29T09:47:17.438474+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/AndrewCurran_/status/2127127873802911864": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525681+00:00",
+        "error": null
+      }
+    },
+    "https://bannedfromgoogle.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525685+00:00",
+        "error": null
+      }
+    },
+    "https://health.clevelandclinic.org/ozempic-babies": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525688+00:00",
+        "error": null
+      }
+    },
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525691+00:00",
+        "error": null
+      }
+    },
+    "https://radar.cloudflare.com/post-quantum": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525693+00:00",
+        "error": null
+      }
+    },
+    "https://www.expressvpn.com/research/2billion-credentials-exposed": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525699+00:00",
+        "error": null
+      }
+    },
+    "https://bencane.com/posts/2026-11-25-failover-often": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525707+00:00",
+        "error": null
+      }
+    },
+    "https://cyrusjavan.com/posts/solving-with-uniqueness": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525710+00:00",
+        "error": null
+      }
+    },
+    "https://kudmitry.com/articles/self-hosted-software-development-factory": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525713+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2611.27425": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525715+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50697631": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525718+00:00",
+        "error": null
+      }
+    },
+    "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525721+00:00",
+        "error": null
+      }
+    },
+    "https://www.umr.io/blog/charlie-munger-harvard-speech": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525724+00:00",
+        "error": null
+      }
+    },
+    "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525727+00:00",
+        "error": null
+      }
+    },
+    "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525729+00:00",
+        "error": null
+      }
+    },
+    "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525732+00:00",
+        "error": null
+      }
+    },
+    "https://unya.github.io/xl1200-emu": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525735+00:00",
+        "error": null
+      }
+    },
+    "https://hyperties.org/machine/games/zork": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525738+00:00",
+        "error": null
+      }
+    },
+    "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525741+00:00",
+        "error": null
+      }
+    },
+    "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-11-30T10:56:40.525743+00:00",
         "error": null
       }
     }
