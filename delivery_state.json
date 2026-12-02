@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:28:07.098388+00:00",
+  "updated_at": "2026-12-02T23:42:54.621686+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -475,6 +475,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-02-f36e0f4b661e.md",
             "slug": "2026-12-02-f36e0f4b661e",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-02T23:42:54.621492+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-03-ab0e591daf89.md",
+            "slug": "2026-12-03-ab0e591daf89",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -4680,6 +4696,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-01T18:28:07.098382+00:00",
+        "error": null
+      }
+    },
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621644+00:00",
+        "error": null
+      }
+    },
+    "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621646+00:00",
+        "error": null
+      }
+    },
+    "https://marcarea.com/weblog/2026/11/04/ai-and-me": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621647+00:00",
+        "error": null
+      }
+    },
+    "https://www.dwarkesh.com/p/no-internal-external-gap": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621648+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50716606": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621649+00:00",
+        "error": null
+      }
+    },
+    "https://words.filippo.io/nsa-advisory": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621651+00:00",
+        "error": null
+      }
+    },
+    "https://deepmind.google/models/gemma/cellgemma": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621658+00:00",
+        "error": null
+      }
+    },
+    "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621660+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/laravel/go": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621662+00:00",
+        "error": null
+      }
+    },
+    "https://8e9f.github.io/amber_eye": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621664+00:00",
+        "error": null
+      }
+    },
+    "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621666+00:00",
+        "error": null
+      }
+    },
+    "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621667+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/finiteloop/truss": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621669+00:00",
+        "error": null
+      }
+    },
+    "https://engineering.moab.com/posts/subminute-ci": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621670+00:00",
+        "error": null
+      }
+    },
+    "https://codeberg.org/ziglang/zig/pulls/37793": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621671+00:00",
+        "error": null
+      }
+    },
+    "https://therightsmonster.org/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621673+00:00",
+        "error": null
+      }
+    },
+    "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621675+00:00",
+        "error": null
+      }
+    },
+    "https://www.openssh.org/pq.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621676+00:00",
+        "error": null
+      }
+    },
+    "https://guitarist.tools": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621678+00:00",
+        "error": null
+      }
+    },
+    "https://lsrx.net/blog/the-uberization-of-software": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-02T23:42:54.621680+00:00",
         "error": null
       }
     }
