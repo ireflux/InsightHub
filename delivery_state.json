@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:49:54.824089+00:00",
+  "updated_at": "2026-12-05T10:06:09.677702+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -507,6 +507,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-04-b019fbfa3331.md",
             "slug": "2026-12-04-b019fbfa3331",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-05T10:06:09.677496+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-05-3786e4d9c32b.md",
+            "slug": "2026-12-05-3786e4d9c32b",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -4992,6 +5008,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-04T02:49:54.824079+00:00",
+        "error": null
+      }
+    },
+    "https://an.dywa.ng/ecc.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677654+00:00",
+        "error": null
+      }
+    },
+    "https://www.noemamag.com/intellectual-debt-after-generative-ai": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677657+00:00",
+        "error": null
+      }
+    },
+    "https://blesswrong.com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677659+00:00",
+        "error": null
+      }
+    },
+    "https://echo.ls/dots-cwc": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677660+00:00",
+        "error": null
+      }
+    },
+    "https://spectrum.ieee.org/anthropic-ipo-security": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677662+00:00",
+        "error": null
+      }
+    },
+    "https://cleanyour.tv": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677664+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677670+00:00",
+        "error": null
+      }
+    },
+    "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677673+00:00",
+        "error": null
+      }
+    },
+    "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677674+00:00",
+        "error": null
+      }
+    },
+    "https://andonlabs.com/evals/mmm-bench": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677676+00:00",
+        "error": null
+      }
+    },
+    "https://tinybrowser.ericc.ch/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677678+00:00",
+        "error": null
+      }
+    },
+    "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677679+00:00",
+        "error": null
+      }
+    },
+    "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677681+00:00",
+        "error": null
+      }
+    },
+    "https://kitsonkelly.com/posts/demise-of-deno": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677682+00:00",
+        "error": null
+      }
+    },
+    "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677684+00:00",
+        "error": null
+      }
+    },
+    "https://bspicesim.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677685+00:00",
+        "error": null
+      }
+    },
+    "https://microsoft.github.io/FreeHand": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677687+00:00",
+        "error": null
+      }
+    },
+    "https://blog.cr.yp.to/20220805-nsa.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677691+00:00",
+        "error": null
+      }
+    },
+    "https://nand2mario.github.io/posts/2026/z86": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677692+00:00",
+        "error": null
+      }
+    },
+    "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-05T10:06:09.677696+00:00",
         "error": null
       }
     }
