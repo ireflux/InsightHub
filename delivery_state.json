@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:06:09.677702+00:00",
+  "updated_at": "2026-12-06T09:48:17.046740+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -523,6 +523,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-05-3786e4d9c32b.md",
             "slug": "2026-12-05-3786e4d9c32b",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-06T09:48:17.046483+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-06-a467437f81e4.md",
+            "slug": "2026-12-06-a467437f81e4",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -5148,6 +5164,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-05T10:06:09.677696+00:00",
+        "error": null
+      }
+    },
+    "https://www.anthropic.com/news/joint-statement-cryptography": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046675+00:00",
+        "error": null
+      }
+    },
+    "https://blog.ovalerio.net/archives/3359": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046680+00:00",
+        "error": null
+      }
+    },
+    "https://mistral.ai/products/vibe": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046682+00:00",
+        "error": null
+      }
+    },
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046685+00:00",
+        "error": null
+      }
+    },
+    "https://www.openbridge.no": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046688+00:00",
+        "error": null
+      }
+    },
+    "https://oleksgorpynich.com/blog/claude-drone": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046691+00:00",
+        "error": null
+      }
+    },
+    "https://microsoft.ai/news/mai-transcribe-2-5": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046698+00:00",
+        "error": null
+      }
+    },
+    "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046701+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/ActionRetro/nugget-linux": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046703+00:00",
+        "error": null
+      }
+    },
+    "https://viva.pressbooks.pub/openmusictheory": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046706+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046712+00:00",
+        "error": null
+      }
+    },
+    "https://www.sciencefocus.com/news/snakes-cartwheel-footage": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046714+00:00",
+        "error": null
+      }
+    },
+    "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046717+00:00",
+        "error": null
+      }
+    },
+    "https://www.youtube.com/watch?v=-1AajkwngqM": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046719+00:00",
+        "error": null
+      }
+    },
+    "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046721+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/benkrasnow/Two_photon_mesoscope": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046723+00:00",
+        "error": null
+      }
+    },
+    "https://00f.net/2026/12/04/minisign2": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046726+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/baidu/Unlimited-SVG": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046728+00:00",
+        "error": null
+      }
+    },
+    "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046730+00:00",
+        "error": null
+      }
+    },
+    "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-06T09:48:17.046732+00:00",
         "error": null
       }
     }
