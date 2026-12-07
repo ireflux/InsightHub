@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:48:17.046740+00:00",
+  "updated_at": "2026-12-07T10:53:26.390979+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -539,6 +539,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-06-a467437f81e4.md",
             "slug": "2026-12-06-a467437f81e4",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-07T10:53:26.390736+00:00",
+      "items_count": 19,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-07-d0fd6e18169f.md",
+            "slug": "2026-12-07-d0fd6e18169f",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -5304,6 +5320,139 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-06T09:48:17.046732+00:00",
+        "error": null
+      }
+    },
+    "https://hy.tencent.ai/research/hymath?langVersion=en": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390929+00:00",
+        "error": null
+      }
+    },
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390932+00:00",
+        "error": null
+      }
+    },
+    "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390939+00:00",
+        "error": null
+      }
+    },
+    "https://www.math.ias.edu/~bhatt/resolutions/index.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390941+00:00",
+        "error": null
+      }
+    },
+    "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390943+00:00",
+        "error": null
+      }
+    },
+    "https://chetaslua.github.io/pelican-ride": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390945+00:00",
+        "error": null
+      }
+    },
+    "https://www.dogatekin.com/blog/zurich-cryptogram": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390950+00:00",
+        "error": null
+      }
+    },
+    "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390955+00:00",
+        "error": null
+      }
+    },
+    "https://predictabledesigns.com/hardware-design-rules-never-break": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390957+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390959+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/matu6968/open-mt7601u-fw": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390960+00:00",
+        "error": null
+      }
+    },
+    "https://ashutoshai.com/showcase/guides/local-family-medical-companion": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390962+00:00",
+        "error": null
+      }
+    },
+    "https://dbushell.com/2026/11/16/visited-links": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390965+00:00",
+        "error": null
+      }
+    },
+    "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390966+00:00",
+        "error": null
+      }
+    },
+    "https://chess-visualization.joshuadam.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390967+00:00",
+        "error": null
+      }
+    },
+    "https://raemond.com/enigma": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390969+00:00",
+        "error": null
+      }
+    },
+    "https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390970+00:00",
+        "error": null
+      }
+    },
+    "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390971+00:00",
+        "error": null
+      }
+    },
+    "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-07T10:53:26.390973+00:00",
         "error": null
       }
     }
