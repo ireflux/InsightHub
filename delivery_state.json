@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:53:26.390979+00:00",
+  "updated_at": "2026-12-08T12:44:38.306702+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -555,6 +555,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-07-d0fd6e18169f.md",
             "slug": "2026-12-07-d0fd6e18169f",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-08T12:44:38.306356+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-08-680245bff0d0.md",
+            "slug": "2026-12-08-680245bff0d0",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -5453,6 +5469,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-07T10:53:26.390973+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50797973": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306612+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50796504": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306620+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/__alpoge__/status/2130080183470411888": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306624+00:00",
+        "error": null
+      }
+    },
+    "https://fig.blue/posts/they-are-vibecoding-in-the-field": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306628+00:00",
+        "error": null
+      }
+    },
+    "https://www.openwall.com/lists/oss-security/2026/12/07/3": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306637+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50798828": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306641+00:00",
+        "error": null
+      }
+    },
+    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306648+00:00",
+        "error": null
+      }
+    },
+    "https://cohere.com/blog/transcribe-2": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306652+00:00",
+        "error": null
+      }
+    },
+    "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306656+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50805617": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306659+00:00",
+        "error": null
+      }
+    },
+    "https://defyallchallenges.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306662+00:00",
+        "error": null
+      }
+    },
+    "https://mrbruh.com/zoom": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306665+00:00",
+        "error": null
+      }
+    },
+    "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306669+00:00",
+        "error": null
+      }
+    },
+    "https://zhoujingyu.com/nedo": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306671+00:00",
+        "error": null
+      }
+    },
+    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306674+00:00",
+        "error": null
+      }
+    },
+    "https://carol-lyh.github.io/Jeveration": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306678+00:00",
+        "error": null
+      }
+    },
+    "https://tombennet.dev/blog/chrome-prerendering-is-weird": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306681+00:00",
+        "error": null
+      }
+    },
+    "https://zserge.com/posts/nokia": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306684+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50782864": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306687+00:00",
+        "error": null
+      }
+    },
+    "https://questdb.com/careers/core-database-engineer": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-08T12:44:38.306690+00:00",
         "error": null
       }
     }
