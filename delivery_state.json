@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:44:38.306702+00:00",
+  "updated_at": "2026-12-09T14:04:25.856514+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -571,6 +571,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-08-680245bff0d0.md",
             "slug": "2026-12-08-680245bff0d0",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-09T14:04:25.856291+00:00",
+      "items_count": 19,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-09-b145ef5efcd3.md",
+            "slug": "2026-12-09-b145ef5efcd3",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -5609,6 +5625,139 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-08T12:44:38.306690+00:00",
+        "error": null
+      }
+    },
+    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856474+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/ID_AA_Carmack/status/2130364067005251907": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856476+00:00",
+        "error": null
+      }
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856477+00:00",
+        "error": null
+      }
+    },
+    "https://openrouter.ai/state-of-ai/2026": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856479+00:00",
+        "error": null
+      }
+    },
+    "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856480+00:00",
+        "error": null
+      }
+    },
+    "https://web.eecs.umich.edu/~paulgrub/essay.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856482+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/google/anneal": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856488+00:00",
+        "error": null
+      }
+    },
+    "https://www.nianticspatial.com/blog/vega": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856490+00:00",
+        "error": null
+      }
+    },
+    "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856493+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/paulmillr/status/2129049156719427881": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856495+00:00",
+        "error": null
+      }
+    },
+    "https://fragcoord.xyz/t/tf1bv2g5": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856496+00:00",
+        "error": null
+      }
+    },
+    "https://asteriskmag.com/issues/16/we-are-all-playable-characters": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856497+00:00",
+        "error": null
+      }
+    },
+    "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856499+00:00",
+        "error": null
+      }
+    },
+    "https://essenceia.github.io/projects/expresso": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856500+00:00",
+        "error": null
+      }
+    },
+    "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856501+00:00",
+        "error": null
+      }
+    },
+    "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856503+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2612.13694": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856504+00:00",
+        "error": null
+      }
+    },
+    "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856506+00:00",
+        "error": null
+      }
+    },
+    "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-09T14:04:25.856507+00:00",
         "error": null
       }
     }
