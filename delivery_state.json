@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:04:25.856514+00:00",
+  "updated_at": "2026-12-10T16:17:24.097495+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -587,6 +587,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-09-b145ef5efcd3.md",
             "slug": "2026-12-09-b145ef5efcd3",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T16:17:24.097201+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-11-090fac973910.md",
+            "slug": "2026-12-11-090fac973910",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -5758,6 +5774,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-09T14:04:25.856507+00:00",
+        "error": null
+      }
+    },
+    "https://soghoian.net/blog/internet-needs-new-locks": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097408+00:00",
+        "error": null
+      }
+    },
+    "https://blog.cloudflare.com/1111-withdrawal-from-belgium": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097416+00:00",
+        "error": null
+      }
+    },
+    "https://hyperknot.com/blog/github-sponsors-fee-bug": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097420+00:00",
+        "error": null
+      }
+    },
+    "https://olo-desktop.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097425+00:00",
+        "error": null
+      }
+    },
+    "https://maccus.fr/en/theta-danish-social-network": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097429+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/tiann/iDroid": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097433+00:00",
+        "error": null
+      }
+    },
+    "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097441+00:00",
+        "error": null
+      }
+    },
+    "https://blog.bosscher.ch/posts/linux_memory_hierarchy": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097445+00:00",
+        "error": null
+      }
+    },
+    "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097448+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/QwenLM/Qwen-SVG": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097450+00:00",
+        "error": null
+      }
+    },
+    "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097454+00:00",
+        "error": null
+      }
+    },
+    "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097457+00:00",
+        "error": null
+      }
+    },
+    "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097460+00:00",
+        "error": null
+      }
+    },
+    "https://wassimulator.com/blog/programming-vehicles-in-games": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097463+00:00",
+        "error": null
+      }
+    },
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097466+00:00",
+        "error": null
+      }
+    },
+    "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097469+00:00",
+        "error": null
+      }
+    },
+    "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097477+00:00",
+        "error": null
+      }
+    },
+    "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097480+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/nats-io/nats.net": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097483+00:00",
+        "error": null
+      }
+    },
+    "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-10T16:17:24.097486+00:00",
         "error": null
       }
     }
