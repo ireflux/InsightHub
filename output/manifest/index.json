@@ -1,7 +1,25 @@
 {
   "site_timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T00:17:24.090786+08:00",
+  "generated_at": "2026-12-12T01:30:16.050763+08:00",
   "posts": [
+    {
+      "id": "2026-12-12-a5473f7c3c76",
+      "run_id": "a5473f7c3c76",
+      "date": "2026-12-12",
+      "title": "每日趋势观察 2026-12-12",
+      "slug": "2026-12-12-a5473f7c3c76",
+      "markdown_path": "posts/2026-12-12-a5473f7c3c76.md",
+      "summary": "- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants): Hacker News Story: Dario Amodei wants to destroy open LLMs through ",
+      "tags": [
+        "hacker_news"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "item_count": 20,
+      "is_empty_update": false,
+      "created_at": "2026-12-12T01:30:16.050763+08:00"
+    },
     {
       "id": "2026-12-11-090fac973910",
       "run_id": "090fac973910",

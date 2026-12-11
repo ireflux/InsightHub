@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:17:24.097495+00:00",
+  "updated_at": "2026-12-11T17:30:16.054258+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -603,6 +603,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-11-090fac973910.md",
             "slug": "2026-12-11-090fac973910",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-11T17:30:16.054021+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-12-a5473f7c3c76.md",
+            "slug": "2026-12-12-a5473f7c3c76",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -5914,6 +5930,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-10T16:17:24.097486+00:00",
+        "error": null
+      }
+    },
+    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054193+00:00",
+        "error": null
+      }
+    },
+    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054198+00:00",
+        "error": null
+      }
+    },
+    "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054201+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/echinaceous/status/2130878499208724658": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054204+00:00",
+        "error": null
+      }
+    },
+    "https://www.ff.bio/ui/evangelion": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054206+00:00",
+        "error": null
+      }
+    },
+    "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054209+00:00",
+        "error": null
+      }
+    },
+    "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054216+00:00",
+        "error": null
+      }
+    },
+    "https://eaton-works.com/2026/12/10/god-mode-at-the-border": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054218+00:00",
+        "error": null
+      }
+    },
+    "https://openface.co/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054220+00:00",
+        "error": null
+      }
+    },
+    "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054223+00:00",
+        "error": null
+      }
+    },
+    "https://earendil.com/posts/radius": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054225+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/GergelyOrosz/status/2131369752366821563": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054227+00:00",
+        "error": null
+      }
+    },
+    "https://www.scd31.com/posts/daily-driving-a-blackberry-again": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054233+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/jcenters/status/2131159012800626885": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054235+00:00",
+        "error": null
+      }
+    },
+    "https://cryptography-letter.ai": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054240+00:00",
+        "error": null
+      }
+    },
+    "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054242+00:00",
+        "error": null
+      }
+    },
+    "https://aegir.org/words/snail-box": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054244+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054247+00:00",
+        "error": null
+      }
+    },
+    "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054249+00:00",
+        "error": null
+      }
+    },
+    "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-11T17:30:16.054251+00:00",
         "error": null
       }
     }
