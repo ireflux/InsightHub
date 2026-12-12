@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:30:16.054258+00:00",
+  "updated_at": "2026-12-12T16:23:51.376475+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -619,6 +619,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-12-a5473f7c3c76.md",
             "slug": "2026-12-12-a5473f7c3c76",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T16:23:51.376117+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-13-3a883876d359.md",
+            "slug": "2026-12-13-3a883876d359",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6070,6 +6086,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-11T17:30:16.054251+00:00",
+        "error": null
+      }
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376388+00:00",
+        "error": null
+      }
+    },
+    "https://portablemarkdown.com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376396+00:00",
+        "error": null
+      }
+    },
+    "https://www.danshapiro.com/blog/2026/12/search-smuggling": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376400+00:00",
+        "error": null
+      }
+    },
+    "https://moreisdifferent.blog/p/detecting-random-number-generator": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376404+00:00",
+        "error": null
+      }
+    },
+    "https://asteriskmag.com/issues/15/how-diplomats-see-the-world": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376408+00:00",
+        "error": null
+      }
+    },
+    "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376412+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/jart/cosmopolitan/releases/tag/5.0.0": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376419+00:00",
+        "error": null
+      }
+    },
+    "https://simedw.com/2026/12/10/skiva-retro-console": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376423+00:00",
+        "error": null
+      }
+    },
+    "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376427+00:00",
+        "error": null
+      }
+    },
+    "https://neilmacintyre.com/posts/trace-act": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376430+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/plainprince/pwb": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376433+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50865757": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376436+00:00",
+        "error": null
+      }
+    },
+    "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376439+00:00",
+        "error": null
+      }
+    },
+    "https://ssg.dev/the-swamp-of-brilliant-ideas": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376442+00:00",
+        "error": null
+      }
+    },
+    "https://engineersneedart.com/blog/phosphor/phosphor.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376445+00:00",
+        "error": null
+      }
+    },
+    "https://theorem.dev/blog/theorems-that-scale": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376448+00:00",
+        "error": null
+      }
+    },
+    "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376456+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/dadanobel/ptolemy": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376459+00:00",
+        "error": null
+      }
+    },
+    "https://wherewelive.bogachev.fr/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376463+00:00",
+        "error": null
+      }
+    },
+    "https://tobilehman.com/math/homotopy": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-12T16:23:51.376466+00:00",
         "error": null
       }
     }
