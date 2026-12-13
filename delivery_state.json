@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:23:51.376475+00:00",
+  "updated_at": "2026-12-13T15:22:38.745871+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -635,6 +635,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-13-3a883876d359.md",
             "slug": "2026-12-13-3a883876d359",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-13T15:22:38.745619+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-13-80c2c634b27d.md",
+            "slug": "2026-12-13-80c2c634b27d",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6226,6 +6242,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-12T16:23:51.376466+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50872798": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745799+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745815+00:00",
+        "error": null
+      }
+    },
+    "https://science.caseyhandmer.com/alzheimers": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745819+00:00",
+        "error": null
+      }
+    },
+    "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745821+00:00",
+        "error": null
+      }
+    },
+    "https://math.mit.edu/~drew/erh": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745824+00:00",
+        "error": null
+      }
+    },
+    "https://safe-c-project.github.io/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745827+00:00",
+        "error": null
+      }
+    },
+    "https://pet-the-cat.pages.dev/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745833+00:00",
+        "error": null
+      }
+    },
+    "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745836+00:00",
+        "error": null
+      }
+    },
+    "https://www.adriankrebs.ch/blog/white-christmas": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745838+00:00",
+        "error": null
+      }
+    },
+    "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745841+00:00",
+        "error": null
+      }
+    },
+    "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745843+00:00",
+        "error": null
+      }
+    },
+    "https://iforgot.apple.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745845+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745847+00:00",
+        "error": null
+      }
+    },
+    "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745849+00:00",
+        "error": null
+      }
+    },
+    "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745851+00:00",
+        "error": null
+      }
+    },
+    "https://garo-lang.interjectedfuture.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745854+00:00",
+        "error": null
+      }
+    },
+    "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745856+00:00",
+        "error": null
+      }
+    },
+    "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745858+00:00",
+        "error": null
+      }
+    },
+    "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745861+00:00",
+        "error": null
+      }
+    },
+    "https://pnppl.cc/fs-ir": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-13T15:22:38.745863+00:00",
         "error": null
       }
     }
