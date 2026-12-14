@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:22:38.745871+00:00",
+  "updated_at": "2026-12-14T16:44:15.555699+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -651,6 +651,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-13-80c2c634b27d.md",
             "slug": "2026-12-13-80c2c634b27d",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-14T16:44:15.555365+00:00",
+      "items_count": 19,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-15-e14e0fa900dc.md",
+            "slug": "2026-12-15-e14e0fa900dc",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6382,6 +6398,139 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-13T15:22:38.745863+00:00",
+        "error": null
+      }
+    },
+    "https://api-docs.deepseek.com/zh-cn/updates": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555621+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50890747": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555629+00:00",
+        "error": null
+      }
+    },
+    "https://tadhglewis.dev/github-sponsors-not-paid": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555633+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/google-antigravity/antigravity-cli/issues/1641": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555636+00:00",
+        "error": null
+      }
+    },
+    "https://status.hashicorp.com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555640+00:00",
+        "error": null
+      }
+    },
+    "https://ainowinstitute.org/publications/research/same-gig-different-pay": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555644+00:00",
+        "error": null
+      }
+    },
+    "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555651+00:00",
+        "error": null
+      }
+    },
+    "https://x2c-lang.dev/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555655+00:00",
+        "error": null
+      }
+    },
+    "https://xyflow.com/strudel-flow": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555659+00:00",
+        "error": null
+      }
+    },
+    "https://bbodi.github.io/pomarlang": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555662+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555665+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/rafaelfranca/rails-formal": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555668+00:00",
+        "error": null
+      }
+    },
+    "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555671+00:00",
+        "error": null
+      }
+    },
+    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555674+00:00",
+        "error": null
+      }
+    },
+    "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555678+00:00",
+        "error": null
+      }
+    },
+    "https://sarah.dev/blog/recalculating-how-we-use-webassembly": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555681+00:00",
+        "error": null
+      }
+    },
+    "https://agentjam.com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555684+00:00",
+        "error": null
+      }
+    },
+    "https://bugsingrass.substack.com/p/some-things-i-noticed-taing": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555687+00:00",
+        "error": null
+      }
+    },
+    "https://www.mattkeeter.com/blog/2026-11-23-snowflake": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-14T16:44:15.555690+00:00",
         "error": null
       }
     }
