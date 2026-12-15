@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:44:15.555699+00:00",
+  "updated_at": "2026-12-15T21:07:32.128276+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -667,6 +667,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-15-e14e0fa900dc.md",
             "slug": "2026-12-15-e14e0fa900dc",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-15T21:07:32.127974+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-16-33a152ecd873.md",
+            "slug": "2026-12-16-33a152ecd873",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6531,6 +6547,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-14T16:44:15.555690+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/lostfnm/hotd0g": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128225+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50906074": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128231+00:00",
+        "error": null
+      }
+    },
+    "https://jonathannen.com/principles-of-loop-engineering": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128234+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50908326": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128236+00:00",
+        "error": null
+      }
+    },
+    "https://blog.comma.ai/openpilot1.0": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128238+00:00",
+        "error": null
+      }
+    },
+    "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128240+00:00",
+        "error": null
+      }
+    },
+    "https://go.dev/blog/llm-era": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128246+00:00",
+        "error": null
+      }
+    },
+    "https://jo3-l.dev/posts/chonky-sdk": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128248+00:00",
+        "error": null
+      }
+    },
+    "https://docs.fly.io/sprites/sprites-2/overview": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128250+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/tenderlove/zruby": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128252+00:00",
+        "error": null
+      }
+    },
+    "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128254+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/rfgplk/fibmalloc": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128255+00:00",
+        "error": null
+      }
+    },
+    "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128257+00:00",
+        "error": null
+      }
+    },
+    "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128259+00:00",
+        "error": null
+      }
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128261+00:00",
+        "error": null
+      }
+    },
+    "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128262+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50905886": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128264+00:00",
+        "error": null
+      }
+    },
+    "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128266+00:00",
+        "error": null
+      }
+    },
+    "https://rewind.haveibeenpwned.com/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128268+00:00",
+        "error": null
+      }
+    },
+    "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-15T21:07:32.128270+00:00",
         "error": null
       }
     }

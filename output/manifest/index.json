@@ -1,7 +1,25 @@
 {
   "site_timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T00:44:15.551840+08:00",
+  "generated_at": "2026-12-16T05:07:32.124539+08:00",
   "posts": [
+    {
+      "id": "2026-12-16-33a152ecd873",
+      "run_id": "33a152ecd873",
+      "date": "2026-12-16",
+      "title": "每日趋势观察 2026-12-16",
+      "slug": "2026-12-16-33a152ecd873",
+      "markdown_path": "posts/2026-12-16-33a152ecd873.md",
+      "summary": "- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g): Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC).",
+      "tags": [
+        "hacker_news"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "item_count": 20,
+      "is_empty_update": false,
+      "created_at": "2026-12-16T05:07:32.124539+08:00"
+    },
     {
       "id": "2026-12-15-e14e0fa900dc",
       "run_id": "e14e0fa900dc",
