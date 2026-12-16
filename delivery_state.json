@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:07:32.128276+00:00",
+  "updated_at": "2026-12-16T13:07:06.997400+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -683,6 +683,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-16-33a152ecd873.md",
             "slug": "2026-12-16-33a152ecd873",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-16T13:07:06.997111+00:00",
+      "items_count": 18,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-16-68267cfaaece.md",
+            "slug": "2026-12-16-68267cfaaece",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6687,6 +6703,132 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-15T21:07:32.128270+00:00",
+        "error": null
+      }
+    },
+    "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997352+00:00",
+        "error": null
+      }
+    },
+    "https://www.youtube.com/watch?v=1Lka-hNXP74": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997354+00:00",
+        "error": null
+      }
+    },
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997355+00:00",
+        "error": null
+      }
+    },
+    "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997357+00:00",
+        "error": null
+      }
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997362+00:00",
+        "error": null
+      }
+    },
+    "https://www.health100.com/phr_privacy_policy": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997365+00:00",
+        "error": null
+      }
+    },
+    "https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997371+00:00",
+        "error": null
+      }
+    },
+    "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997373+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997374+00:00",
+        "error": null
+      }
+    },
+    "https://cloud-lab-lovis.vercel.app": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997377+00:00",
+        "error": null
+      }
+    },
+    "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997378+00:00",
+        "error": null
+      }
+    },
+    "https://plus.maths.org/myths-maths-golden-ratio": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997380+00:00",
+        "error": null
+      }
+    },
+    "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997381+00:00",
+        "error": null
+      }
+    },
+    "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997387+00:00",
+        "error": null
+      }
+    },
+    "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997388+00:00",
+        "error": null
+      }
+    },
+    "https://blog.ui.com/article/introducing-unifi-remote": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997390+00:00",
+        "error": null
+      }
+    },
+    "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997392+00:00",
+        "error": null
+      }
+    },
+    "https://www.ycombinator.com/companies/truevault": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-16T13:07:06.997393+00:00",
         "error": null
       }
     }
