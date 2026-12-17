@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:07:06.997400+00:00",
+  "updated_at": "2026-12-17T08:03:30.310403+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -699,6 +699,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-16-68267cfaaece.md",
             "slug": "2026-12-16-68267cfaaece",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-17T08:03:30.310122+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-17-8c815634d2ea.md",
+            "slug": "2026-12-17-8c815634d2ea",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6829,6 +6845,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-16T13:07:06.997393+00:00",
+        "error": null
+      }
+    },
+    "https://annas-archive.gl/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310337+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50927980": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310341+00:00",
+        "error": null
+      }
+    },
+    "https://www.ownyourphone.org/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310344+00:00",
+        "error": null
+      }
+    },
+    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310347+00:00",
+        "error": null
+      }
+    },
+    "https://www.fast.ai/posts/2026-12-09-problem-finding": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310350+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/saadkamal/opensky": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310352+00:00",
+        "error": null
+      }
+    },
+    "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310359+00:00",
+        "error": null
+      }
+    },
+    "https://www.php.net/archive/2026.php": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310362+00:00",
+        "error": null
+      }
+    },
+    "https://seclists.org/oss-sec/2026/q4/1214": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310364+00:00",
+        "error": null
+      }
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310366+00:00",
+        "error": null
+      }
+    },
+    "https://redis.io/blog/security-incident-redis-development-systems-122026": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310369+00:00",
+        "error": null
+      }
+    },
+    "https://windscribe.com/blog/windscribe-is-leaving-canada": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310371+00:00",
+        "error": null
+      }
+    },
+    "https://wisdomtable.ai/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310377+00:00",
+        "error": null
+      }
+    },
+    "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310379+00:00",
+        "error": null
+      }
+    },
+    "https://www.pgbouncer.org/changelog.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310381+00:00",
+        "error": null
+      }
+    },
+    "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310386+00:00",
+        "error": null
+      }
+    },
+    "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310388+00:00",
+        "error": null
+      }
+    },
+    "https://www.freebsd.org/releases/15.2R/relnotes": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310391+00:00",
+        "error": null
+      }
+    },
+    "https://fontsinuse.com/uses/28760/neon-genesis-evangelion": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310393+00:00",
+        "error": null
+      }
+    },
+    "https://community.wolfram.com/t/2027-is-prime-year/28811": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-17T08:03:30.310395+00:00",
         "error": null
       }
     }

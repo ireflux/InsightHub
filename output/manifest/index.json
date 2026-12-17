@@ -1,7 +1,25 @@
 {
   "site_timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T21:07:06.993430+08:00",
+  "generated_at": "2026-12-17T16:03:30.306610+08:00",
   "posts": [
+    {
+      "id": "2026-12-17-8c815634d2ea",
+      "run_id": "8c815634d2ea",
+      "date": "2026-12-17",
+      "title": "每日趋势观察 2026-12-17",
+      "slug": "2026-12-17-8c815634d2ea",
+      "markdown_path": "posts/2026-12-17-8c815634d2ea.md",
+      "summary": "- [The end of Anna's Archive](https://annas-archive.gl/): The end of Anna's Archive.",
+      "tags": [
+        "hacker_news"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "item_count": 20,
+      "is_empty_update": false,
+      "created_at": "2026-12-17T16:03:30.306610+08:00"
+    },
     {
       "id": "2026-12-16-68267cfaaece",
       "run_id": "68267cfaaece",
