@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:03:30.310403+00:00",
+  "updated_at": "2026-12-18T07:39:41.449723+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -715,6 +715,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-17-8c815634d2ea.md",
             "slug": "2026-12-17-8c815634d2ea",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-18T07:39:41.449511+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-18-598bcf0f7b6c.md",
+            "slug": "2026-12-18-598bcf0f7b6c",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -6985,6 +7001,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-17T08:03:30.310395+00:00",
+        "error": null
+      }
+    },
+    "https://xkcd.com/3338": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449670+00:00",
+        "error": null
+      }
+    },
+    "https://opencode.ai/changelog/v2.6.0": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449673+00:00",
+        "error": null
+      }
+    },
+    "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449675+00:00",
+        "error": null
+      }
+    },
+    "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449676+00:00",
+        "error": null
+      }
+    },
+    "https://www.anthropic.com/conjectures": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449678+00:00",
+        "error": null
+      }
+    },
+    "https://mistral.ai/news/mistral-5": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449681+00:00",
+        "error": null
+      }
+    },
+    "https://thijs.net/posts/epstein-files-unshredded": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449687+00:00",
+        "error": null
+      }
+    },
+    "https://www.terra.security/blog/1leak-1password-autofill-leak": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449689+00:00",
+        "error": null
+      }
+    },
+    "https://nvd.nist.gov/vuln/detail/cve-2026-127227": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449691+00:00",
+        "error": null
+      }
+    },
+    "https://support.google.com/mail/answer/17101213?hl=en": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449696+00:00",
+        "error": null
+      }
+    },
+    "https://defensesindepth.bio/mathocalypse-tracker": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449698+00:00",
+        "error": null
+      }
+    },
+    "https://meet.hn": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449700+00:00",
+        "error": null
+      }
+    },
+    "https://blog.magnolia-ca.eu/hello": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449702+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2612.26424": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449704+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/web-casa/divemakeup": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449705+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/jonathanmuller/NoModem": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449707+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/tczajka/slow-sort": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449709+00:00",
+        "error": null
+      }
+    },
+    "https://www.gr.inc/releases/relic": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449711+00:00",
+        "error": null
+      }
+    },
+    "https://livingmechanisms.com/blog/piaf-in-shenzhen": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449713+00:00",
+        "error": null
+      }
+    },
+    "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-18T07:39:41.449715+00:00",
         "error": null
       }
     }

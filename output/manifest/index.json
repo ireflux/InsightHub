@@ -1,7 +1,25 @@
 {
   "site_timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T16:03:30.306610+08:00",
+  "generated_at": "2026-12-18T15:39:41.446629+08:00",
   "posts": [
+    {
+      "id": "2026-12-18-598bcf0f7b6c",
+      "run_id": "598bcf0f7b6c",
+      "date": "2026-12-18",
+      "title": "每日趋势观察 2026-12-18",
+      "slug": "2026-12-18-598bcf0f7b6c",
+      "markdown_path": "posts/2026-12-18-598bcf0f7b6c.md",
+      "summary": "- [Internet Friends](https://xkcd.com/3338/): xkcd.com is best viewed with Netscape Navigator 4.0 or below on a Pentium 3±1 emulated in Javascript on an Apple IIGS at a screen resolution of 1024x1.",
+      "tags": [
+        "hacker_news"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "item_count": 20,
+      "is_empty_update": false,
+      "created_at": "2026-12-18T15:39:41.446629+08:00"
+    },
     {
       "id": "2026-12-17-8c815634d2ea",
       "run_id": "8c815634d2ea",
