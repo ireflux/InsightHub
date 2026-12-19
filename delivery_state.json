@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:39:41.449723+00:00",
+  "updated_at": "2026-12-19T07:22:14.094169+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -731,6 +731,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-18-598bcf0f7b6c.md",
             "slug": "2026-12-18-598bcf0f7b6c",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-19T07:22:14.093927+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-19-117de56634ff.md",
+            "slug": "2026-12-19-117de56634ff",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -7141,6 +7157,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-18T07:39:41.449715+00:00",
+        "error": null
+      }
+    },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094122+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/anthropics/rattle": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094125+00:00",
+        "error": null
+      }
+    },
+    "https://project-elyx.github.io/ATor": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094127+00:00",
+        "error": null
+      }
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094129+00:00",
+        "error": null
+      }
+    },
+    "https://www.cockroachlabs.com/blog/source-code-protection": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094130+00:00",
+        "error": null
+      }
+    },
+    "https://dev.meta.ai/models/muse-glimmer": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094132+00:00",
+        "error": null
+      }
+    },
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094138+00:00",
+        "error": null
+      }
+    },
+    "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094141+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/V3sr/chonk.cpp": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094142+00:00",
+        "error": null
+      }
+    },
+    "https://weirdware.io/aurora/cyberpunk-performance.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094144+00:00",
+        "error": null
+      }
+    },
+    "https://bongo.cat/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094146+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50960937": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094147+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/emberian/swarmholler": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094149+00:00",
+        "error": null
+      }
+    },
+    "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094151+00:00",
+        "error": null
+      }
+    },
+    "https://opendingo.com/research/2026-11-popular-websites": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094153+00:00",
+        "error": null
+      }
+    },
+    "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094155+00:00",
+        "error": null
+      }
+    },
+    "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094157+00:00",
+        "error": null
+      }
+    },
+    "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094159+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/leanmcp/papersolver": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094160+00:00",
+        "error": null
+      }
+    },
+    "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-19T07:22:14.094162+00:00",
         "error": null
       }
     }
