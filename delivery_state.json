@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:22:14.094169+00:00",
+  "updated_at": "2026-12-20T07:31:12.720260+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -747,6 +747,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-19-117de56634ff.md",
             "slug": "2026-12-19-117de56634ff",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T07:31:12.720016+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-20-a78ef8abed3f.md",
+            "slug": "2026-12-20-a78ef8abed3f",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -7297,6 +7313,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-19T07:22:14.094162+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/mark_k/status/2134189805395120497": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720194+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/the-shop/mitnc": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720196+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50968353": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720197+00:00",
+        "error": null
+      }
+    },
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720199+00:00",
+        "error": null
+      }
+    },
+    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720202+00:00",
+        "error": null
+      }
+    },
+    "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720207+00:00",
+        "error": null
+      }
+    },
+    "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720213+00:00",
+        "error": null
+      }
+    },
+    "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720217+00:00",
+        "error": null
+      }
+    },
+    "https://compute.cheap/models/deepseek-v4-1-flash": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720219+00:00",
+        "error": null
+      }
+    },
+    "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720222+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/marcoarment/flame": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720225+00:00",
+        "error": null
+      }
+    },
+    "https://www.daniellitt.com/research-preview": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720227+00:00",
+        "error": null
+      }
+    },
+    "https://quin.fyi/posts/what-code-looks-like.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720230+00:00",
+        "error": null
+      }
+    },
+    "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720232+00:00",
+        "error": null
+      }
+    },
+    "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720235+00:00",
+        "error": null
+      }
+    },
+    "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720237+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/gianklug/esp-dect": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720243+00:00",
+        "error": null
+      }
+    },
+    "https://en.wikipedia.org/wiki/Battle_of_Kadesh": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720248+00:00",
+        "error": null
+      }
+    },
+    "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720250+00:00",
+        "error": null
+      }
+    },
+    "https://www.youtube.com/watch?v=O9XRIgwDbMw": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-20T07:31:12.720252+00:00",
         "error": null
       }
     }
