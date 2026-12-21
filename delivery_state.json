@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:31:12.720260+00:00",
+  "updated_at": "2026-12-21T08:14:22.758712+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -763,6 +763,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-20-a78ef8abed3f.md",
             "slug": "2026-12-20-a78ef8abed3f",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-21T08:14:22.758492+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-21-854a4349975a.md",
+            "slug": "2026-12-21-854a4349975a",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -7453,6 +7469,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-20T07:31:12.720252+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=50977627": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758663+00:00",
+        "error": null
+      }
+    },
+    "https://verne.sh/goodbye-anthropic": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758666+00:00",
+        "error": null
+      }
+    },
+    "https://paul.koeck.dev/writeups/gemini-chat-titles": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758667+00:00",
+        "error": null
+      }
+    },
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758669+00:00",
+        "error": null
+      }
+    },
+    "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758670+00:00",
+        "error": null
+      }
+    },
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758673+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/macintogdev/status/2134722652149358923": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758680+00:00",
+        "error": null
+      }
+    },
+    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758682+00:00",
+        "error": null
+      }
+    },
+    "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758684+00:00",
+        "error": null
+      }
+    },
+    "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758687+00:00",
+        "error": null
+      }
+    },
+    "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758689+00:00",
+        "error": null
+      }
+    },
+    "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758691+00:00",
+        "error": null
+      }
+    },
+    "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758693+00:00",
+        "error": null
+      }
+    },
+    "https://galilei.com/research/who-specs-the-provers": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758694+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2611.34923": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758696+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/wojfil/iskierka": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758698+00:00",
+        "error": null
+      }
+    },
+    "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758699+00:00",
+        "error": null
+      }
+    },
+    "https://words.filippo.io/yubikey-agent-pqc": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758701+00:00",
+        "error": null
+      }
+    },
+    "https://paperpile.com/blog/rise-and-fall-hallucinations": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758703+00:00",
+        "error": null
+      }
+    },
+    "https://maggieappleton.com/unreasonable-times": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-21T08:14:22.758704+00:00",
         "error": null
       }
     }
