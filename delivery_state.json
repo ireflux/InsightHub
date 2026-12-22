@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:14:22.758712+00:00",
+  "updated_at": "2026-12-22T08:20:52.718897+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -779,6 +779,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-21-854a4349975a.md",
             "slug": "2026-12-21-854a4349975a",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-22T08:20:52.718621+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-22-aae571120d85.md",
+            "slug": "2026-12-22-aae571120d85",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -7609,6 +7625,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-21T08:14:22.758704+00:00",
+        "error": null
+      }
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718835+00:00",
+        "error": null
+      }
+    },
+    "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718839+00:00",
+        "error": null
+      }
+    },
+    "https://commontraces.org/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718842+00:00",
+        "error": null
+      }
+    },
+    "https://pi.dev/roam": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718844+00:00",
+        "error": null
+      }
+    },
+    "https://mutable.cc/blog/deepseek-is-crushing-anthropic": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718846+00:00",
+        "error": null
+      }
+    },
+    "https://antigravity.google/blog/antigravity-mobile": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718848+00:00",
+        "error": null
+      }
+    },
+    "https://www.kimi.ai/blog/kimi-k3-2-flash": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718855+00:00",
+        "error": null
+      }
+    },
+    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718857+00:00",
+        "error": null
+      }
+    },
+    "https://simonwillison.net/2026/Dec/21/claude-5-6": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718860+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51000903": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718862+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/apple/container": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718865+00:00",
+        "error": null
+      }
+    },
+    "https://andonlabs.com/evals/vending-bench-3": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718867+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51002896": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718869+00:00",
+        "error": null
+      }
+    },
+    "https://mesmer.tools/free-tools/tts-generator": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718871+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/vjeux/slean": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718874+00:00",
+        "error": null
+      }
+    },
+    "https://sparcero.com/apis/eu-uk-exchanges": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718876+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/day50-dev/unrefuse": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718878+00:00",
+        "error": null
+      }
+    },
+    "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718880+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51002983": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718882+00:00",
+        "error": null
+      }
+    },
+    "https://watchdog.io/blog/replay": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-22T08:20:52.718889+00:00",
         "error": null
       }
     }
