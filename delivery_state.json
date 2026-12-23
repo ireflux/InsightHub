@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:20:52.718897+00:00",
+  "updated_at": "2026-12-23T08:10:15.103592+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -795,6 +795,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-22-aae571120d85.md",
             "slug": "2026-12-22-aae571120d85",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-23T08:10:15.103378+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-23-6bf36b4f4a3b.md",
+            "slug": "2026-12-23-6bf36b4f4a3b",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -7765,6 +7781,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-22T08:20:52.718889+00:00",
+        "error": null
+      }
+    },
+    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103542+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51008021": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103545+00:00",
+        "error": null
+      }
+    },
+    "https://mistral.ai/news/mistral-discovery": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103547+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/anomalyco/blood": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103549+00:00",
+        "error": null
+      }
+    },
+    "https://openrouter.ai/blog/announcements/verified-zdr": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103551+00:00",
+        "error": null
+      }
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103554+00:00",
+        "error": null
+      }
+    },
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103560+00:00",
+        "error": null
+      }
+    },
+    "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103563+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51008888": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103565+00:00",
+        "error": null
+      }
+    },
+    "https://mistral.ai/pricing": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103567+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51016411": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103569+00:00",
+        "error": null
+      }
+    },
+    "https://plicara.ai/essays/bitter-lesson-still-upon-us": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103571+00:00",
+        "error": null
+      }
+    },
+    "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103573+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/xyproto/tinyhat": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103574+00:00",
+        "error": null
+      }
+    },
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103576+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/utmapp/UTM/releases/tag/v5.0.8": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103578+00:00",
+        "error": null
+      }
+    },
+    "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103580+00:00",
+        "error": null
+      }
+    },
+    "https://plus.maths.org/happy-birthday-london-underground": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103582+00:00",
+        "error": null
+      }
+    },
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103583+00:00",
+        "error": null
+      }
+    },
+    "https://www.doubleai.com/research/compression-and-mechanistic-intervention": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-23T08:10:15.103585+00:00",
         "error": null
       }
     }
