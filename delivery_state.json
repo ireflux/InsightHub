@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:10:15.103592+00:00",
+  "updated_at": "2026-12-24T08:10:26.218107+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -811,6 +811,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-23-6bf36b4f4a3b.md",
             "slug": "2026-12-23-6bf36b4f4a3b",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-24T08:10:26.217860+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-24-1cdd02e02f3a.md",
+            "slug": "2026-12-24-1cdd02e02f3a",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -7921,6 +7937,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-23T08:10:15.103585+00:00",
+        "error": null
+      }
+    },
+    "https://borischerny.com/ai/2026/12/21/software-singularity.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218063+00:00",
+        "error": null
+      }
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218065+00:00",
+        "error": null
+      }
+    },
+    "https://micjm.com/blog/opus-5.6-most-condescending": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218067+00:00",
+        "error": null
+      }
+    },
+    "https://www.adriankrebs.ch/hn-lab-sentiment": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218068+00:00",
+        "error": null
+      }
+    },
+    "https://eieio.games/shellvetica": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218070+00:00",
+        "error": null
+      }
+    },
+    "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218072+00:00",
+        "error": null
+      }
+    },
+    "https://devin.ai/blog/neon-vs-opus": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218078+00:00",
+        "error": null
+      }
+    },
+    "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218080+00:00",
+        "error": null
+      }
+    },
+    "https://www.fastcompany.com/91648185/palmpilot-apps": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218083+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51031812": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218085+00:00",
+        "error": null
+      }
+    },
+    "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218086+00:00",
+        "error": null
+      }
+    },
+    "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218088+00:00",
+        "error": null
+      }
+    },
+    "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218089+00:00",
+        "error": null
+      }
+    },
+    "https://www.fermionresearch.com/research/neutrino-2": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218091+00:00",
+        "error": null
+      }
+    },
+    "https://pagedout.institute/download/PagedOut_010.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218092+00:00",
+        "error": null
+      }
+    },
+    "https://paulirish.github.io/chromatype": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218094+00:00",
+        "error": null
+      }
+    },
+    "https://thinkingmachines.ai/news/inkling-interaction": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218095+00:00",
+        "error": null
+      }
+    },
+    "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218097+00:00",
+        "error": null
+      }
+    },
+    "https://www.science.org/content/blog-post/clinical-trial-nightmare": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218098+00:00",
+        "error": null
+      }
+    },
+    "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-24T08:10:26.218100+00:00",
         "error": null
       }
     }
