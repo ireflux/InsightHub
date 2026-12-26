@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:28:34.143926+00:00",
+  "updated_at": "2026-12-26T08:06:46.576136+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -843,6 +843,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-25-a78e048cc743.md",
             "slug": "2026-12-25-a78e048cc743",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-26T08:06:46.575900+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-26-b6eef1aed819.md",
+            "slug": "2026-12-26-b6eef1aed819",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -8226,6 +8242,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-25T08:28:34.143916+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51053147": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576095+00:00",
+        "error": null
+      }
+    },
+    "https://freenet.org/about/news/freenet-1-0": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576098+00:00",
+        "error": null
+      }
+    },
+    "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576099+00:00",
+        "error": null
+      }
+    },
+    "https://grugbrain.dev/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576100+00:00",
+        "error": null
+      }
+    },
+    "https://docs.inference.coop/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576103+00:00",
+        "error": null
+      }
+    },
+    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576105+00:00",
+        "error": null
+      }
+    },
+    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576110+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/daedlock/hyperbox": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576112+00:00",
+        "error": null
+      }
+    },
+    "https://austinhenley.com/blog/challengingprojects.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576113+00:00",
+        "error": null
+      }
+    },
+    "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576115+00:00",
+        "error": null
+      }
+    },
+    "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576116+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/1c3d1v3r/C-Portify": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576118+00:00",
+        "error": null
+      }
+    },
+    "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576119+00:00",
+        "error": null
+      }
+    },
+    "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576120+00:00",
+        "error": null
+      }
+    },
+    "https://thiesen.dev/posts/you-are-not-google": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576121+00:00",
+        "error": null
+      }
+    },
+    "https://spectrum.ieee.org/ieee-150-years-telephone": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576123+00:00",
+        "error": null
+      }
+    },
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576124+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/rysana-os/ftlc": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576125+00:00",
+        "error": null
+      }
+    },
+    "https://www.youtube.com/watch?v=rytQgMhjh5I": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576126+00:00",
+        "error": null
+      }
+    },
+    "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-26T08:06:46.576128+00:00",
         "error": null
       }
     }
