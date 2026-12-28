@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:06:44.319739+00:00",
+  "updated_at": "2026-12-28T09:10:02.412423+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -875,6 +875,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-27-15feb74c15e0.md",
             "slug": "2026-12-27-15feb74c15e0",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T09:10:02.412163+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-28-169240f46eaf.md",
+            "slug": "2026-12-28-169240f46eaf",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -8538,6 +8554,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-27T08:06:44.319732+00:00",
+        "error": null
+      }
+    },
+    "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412354+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/addyosmani/status/2137276318526148657": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412358+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51080177": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412360+00:00",
+        "error": null
+      }
+    },
+    "https://axxzywastaken.github.io/aurora-feed": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412363+00:00",
+        "error": null
+      }
+    },
+    "https://eprint.iacr.org/2026/3595": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412365+00:00",
+        "error": null
+      }
+    },
+    "http://chunkofcoal.com/posts/gpu-json": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412369+00:00",
+        "error": null
+      }
+    },
+    "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412376+00:00",
+        "error": null
+      }
+    },
+    "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412383+00:00",
+        "error": null
+      }
+    },
+    "https://dynomight.net/feed-readers": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412386+00:00",
+        "error": null
+      }
+    },
+    "https://status.ansible.community": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412388+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2612.32252": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412390+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51083345": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412393+00:00",
+        "error": null
+      }
+    },
+    "https://obryant.dev/p/little-software-factory": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412396+00:00",
+        "error": null
+      }
+    },
+    "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412399+00:00",
+        "error": null
+      }
+    },
+    "https://echo.ls/smb1-ace": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412401+00:00",
+        "error": null
+      }
+    },
+    "https://it.arizona.edu/incident": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412404+00:00",
+        "error": null
+      }
+    },
+    "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412406+00:00",
+        "error": null
+      }
+    },
+    "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412411+00:00",
+        "error": null
+      }
+    },
+    "https://fabian-kuebler.com/posts/ambitious-christmas-present": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412413+00:00",
+        "error": null
+      }
+    },
+    "https://alexandershov.github.io/playing-chess-with-astra-and-fable": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-28T09:10:02.412415+00:00",
         "error": null
       }
     }
