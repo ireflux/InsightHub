@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:10:02.412423+00:00",
+  "updated_at": "2026-12-29T09:05:33.300824+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -891,6 +891,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-28-169240f46eaf.md",
             "slug": "2026-12-28-169240f46eaf",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-29T09:05:33.300540+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-29-255ffde371f5.md",
+            "slug": "2026-12-29-255ffde371f5",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -8694,6 +8710,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-28T09:10:02.412415+00:00",
+        "error": null
+      }
+    },
+    "https://de-claude.net/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300760+00:00",
+        "error": null
+      }
+    },
+    "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300763+00:00",
+        "error": null
+      }
+    },
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300765+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/LayoutXML/Umber-Finch-check": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300766+00:00",
+        "error": null
+      }
+    },
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300768+00:00",
+        "error": null
+      }
+    },
+    "https://lava.security/blog/ansible-galaxy-compromise": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300770+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/fournarin/claymation": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300791+00:00",
+        "error": null
+      }
+    },
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300794+00:00",
+        "error": null
+      }
+    },
+    "https://openuncensored.com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300796+00:00",
+        "error": null
+      }
+    },
+    "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014875": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300798+00:00",
+        "error": null
+      }
+    },
+    "https://www.yanirnulman.com/humane": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300800+00:00",
+        "error": null
+      }
+    },
+    "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300801+00:00",
+        "error": null
+      }
+    },
+    "https://xorvoid.com/lockfree_programming_a_mental_model.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300803+00:00",
+        "error": null
+      }
+    },
+    "https://yespress.io/netbsd": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300805+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300806+00:00",
+        "error": null
+      }
+    },
+    "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300808+00:00",
+        "error": null
+      }
+    },
+    "https://facebookresearch.github.io/DeFormer": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300810+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/kklemon/gpucc": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300811+00:00",
+        "error": null
+      }
+    },
+    "https://xorvoid.com/milk_and_cookies.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300814+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/JacksonDam/32Silicon": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-29T09:05:33.300816+00:00",
         "error": null
       }
     }
