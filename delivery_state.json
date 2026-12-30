@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:05:33.300824+00:00",
+  "updated_at": "2026-12-30T08:57:21.490394+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -907,6 +907,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-29-255ffde371f5.md",
             "slug": "2026-12-29-255ffde371f5",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-30T08:57:21.490062+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2026-12-30-039f3ea26a9c.md",
+            "slug": "2026-12-30-039f3ea26a9c",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -8850,6 +8866,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-29T09:05:33.300816+00:00",
+        "error": null
+      }
+    },
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490308+00:00",
+        "error": null
+      }
+    },
+    "https://wakefield.co/research/glibc-local-privilege-escalation": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490313+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51109767": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490315+00:00",
+        "error": null
+      }
+    },
+    "https://hkattelu.com/blog/why-is-everyone-making-the-same-game": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490318+00:00",
+        "error": null
+      }
+    },
+    "https://380kv.eu/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490321+00:00",
+        "error": null
+      }
+    },
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490324+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/simeronAI/marlin": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490333+00:00",
+        "error": null
+      }
+    },
+    "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490336+00:00",
+        "error": null
+      }
+    },
+    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490339+00:00",
+        "error": null
+      }
+    },
+    "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490342+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51090202": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490347+00:00",
+        "error": null
+      }
+    },
+    "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490352+00:00",
+        "error": null
+      }
+    },
+    "https://www.openwall.com/lists/oss-security/2026/12/29/9": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490355+00:00",
+        "error": null
+      }
+    },
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490358+00:00",
+        "error": null
+      }
+    },
+    "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490360+00:00",
+        "error": null
+      }
+    },
+    "https://trinkle23897.github.io/beating-neural-nets": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490363+00:00",
+        "error": null
+      }
+    },
+    "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490365+00:00",
+        "error": null
+      }
+    },
+    "https://www.ias.edu/ideas/usefulness-useless-knowledge": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490368+00:00",
+        "error": null
+      }
+    },
+    "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490372+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2612.42643": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2026-12-30T08:57:21.490375+00:00",
         "error": null
       }
     }
