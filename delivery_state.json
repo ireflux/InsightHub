@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:56:14.948052+00:00",
+  "updated_at": "2027-01-01T09:09:32.660086+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -939,6 +939,22 @@
             "status": "success",
             "file_path": "output/posts/2026-12-31-ed573643fe7b.md",
             "slug": "2026-12-31-ed573643fe7b",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-01T09:09:32.659766+00:00",
+      "items_count": 20,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2027-01-01-73f72885a516.md",
+            "slug": "2027-01-01-73f72885a516",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -9162,6 +9178,146 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2026-12-31T08:56:14.948046+00:00",
+        "error": null
+      }
+    },
+    "https://spacexsi.com/news/grok-5": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.659995+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660003+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51139671": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660007+00:00",
+        "error": null
+      }
+    },
+    "https://river.ai/river-1-base": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660011+00:00",
+        "error": null
+      }
+    },
+    "https://thelastshelf.org/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660015+00:00",
+        "error": null
+      }
+    },
+    "https://www.youtube.com/watch?v=QdqXwaX1sqg": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660019+00:00",
+        "error": null
+      }
+    },
+    "https://historyproblems.com/about": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660027+00:00",
+        "error": null
+      }
+    },
+    "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660032+00:00",
+        "error": null
+      }
+    },
+    "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660035+00:00",
+        "error": null
+      }
+    },
+    "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660039+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/openai/codex/issues/71902": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660042+00:00",
+        "error": null
+      }
+    },
+    "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660045+00:00",
+        "error": null
+      }
+    },
+    "https://www.autodidacts.io/the-joy-of-kintsugi": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660049+00:00",
+        "error": null
+      }
+    },
+    "https://www.henrikkarlsson.xyz/p/boredom": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660052+00:00",
+        "error": null
+      }
+    },
+    "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660055+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/RoanBrand/espix": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660063+00:00",
+        "error": null
+      }
+    },
+    "https://dave.cheney.net/tinygo-m68k": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660066+00:00",
+        "error": null
+      }
+    },
+    "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660070+00:00",
+        "error": null
+      }
+    },
+    "https://henrygetz.github.io/PhotoBomb3D": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660073+00:00",
+        "error": null
+      }
+    },
+    "https://oldster.substack.com/p/read-kierkegaard-and-flush": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-01T09:09:32.660076+00:00",
         "error": null
       }
     }

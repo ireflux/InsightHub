@@ -1,7 +1,25 @@
 {
   "site_timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-31T16:56:14.943908+08:00",
+  "generated_at": "2027-01-01T17:09:32.655435+08:00",
   "posts": [
+    {
+      "id": "2027-01-01-73f72885a516",
+      "run_id": "73f72885a516",
+      "date": "2027-01-01",
+      "title": "每日趋势观察 2027-01-01",
+      "slug": "2027-01-01-73f72885a516",
+      "markdown_path": "posts/2027-01-01-73f72885a516.md",
+      "summary": "- [Grok 5](https://spacexsi.com/news/grok-5): News9 min read",
+      "tags": [
+        "hacker_news"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "item_count": 20,
+      "is_empty_update": false,
+      "created_at": "2027-01-01T17:09:32.655435+08:00"
+    },
     {
       "id": "2026-12-31-ed573643fe7b",
       "run_id": "ed573643fe7b",
