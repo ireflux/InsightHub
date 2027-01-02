@@ -1,7 +1,25 @@
 {
   "site_timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-01T17:09:32.655435+08:00",
+  "generated_at": "2027-01-02T16:48:13.937490+08:00",
   "posts": [
+    {
+      "id": "2027-01-02-a95f32c34bdc",
+      "run_id": "a95f32c34bdc",
+      "date": "2027-01-02",
+      "title": "每日趋势观察 2027-01-02",
+      "slug": "2027-01-02-a95f32c34bdc",
+      "markdown_path": "posts/2027-01-02-a95f32c34bdc.md",
+      "summary": "- [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328): My bet is that it won’t actually replace the whole job of SWE, and most white co",
+      "tags": [
+        "hacker_news"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "item_count": 19,
+      "is_empty_update": false,
+      "created_at": "2027-01-02T16:48:13.937490+08:00"
+    },
     {
       "id": "2027-01-01-73f72885a516",
       "run_id": "73f72885a516",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:09:32.660086+00:00",
+  "updated_at": "2027-01-02T08:48:13.942539+00:00",
   "runs": [
     {
       "timestamp": "2026-11-02T08:46:23.135508+00:00",
@@ -955,6 +955,22 @@
             "status": "success",
             "file_path": "output/posts/2027-01-01-73f72885a516.md",
             "slug": "2027-01-01-73f72885a516",
+            "manifest_path": "output/manifest/index.json",
+            "is_empty_update": false
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T08:48:13.942293+00:00",
+      "items_count": 19,
+      "sinks": {
+        "MarkdownFileSink": {
+          "status": "success",
+          "meta": {
+            "status": "success",
+            "file_path": "output/posts/2027-01-02-a95f32c34bdc.md",
+            "slug": "2027-01-02-a95f32c34bdc",
             "manifest_path": "output/manifest/index.json",
             "is_empty_update": false
           }
@@ -9318,6 +9334,139 @@
       "MarkdownFileSink": {
         "status": "success",
         "updated_at": "2027-01-01T09:09:32.660076+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51146328": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942490+00:00",
+        "error": null
+      }
+    },
+    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942494+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51147014": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942496+00:00",
+        "error": null
+      }
+    },
+    "https://news.ycombinator.com/item?id=51144935": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942497+00:00",
+        "error": null
+      }
+    },
+    "https://microsoft.github.io/TRELLIS.3": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942499+00:00",
+        "error": null
+      }
+    },
+    "https://timjansen.id/p/feed/post/21": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942502+00:00",
+        "error": null
+      }
+    },
+    "https://www.petervijeh.com/projects/iran-strike": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942508+00:00",
+        "error": null
+      }
+    },
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942510+00:00",
+        "error": null
+      }
+    },
+    "https://ooopsie.dev/": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942513+00:00",
+        "error": null
+      }
+    },
+    "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942515+00:00",
+        "error": null
+      }
+    },
+    "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942517+00:00",
+        "error": null
+      }
+    },
+    "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942519+00:00",
+        "error": null
+      }
+    },
+    "https://ghost.hack.build": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942521+00:00",
+        "error": null
+      }
+    },
+    "https://arxiv.org/abs/2612.49265": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942523+00:00",
+        "error": null
+      }
+    },
+    "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942525+00:00",
+        "error": null
+      }
+    },
+    "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942527+00:00",
+        "error": null
+      }
+    },
+    "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942529+00:00",
+        "error": null
+      }
+    },
+    "https://suvirbhargav.github.io/claymaid": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942531+00:00",
+        "error": null
+      }
+    },
+    "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225": {
+      "MarkdownFileSink": {
+        "status": "success",
+        "updated_at": "2027-01-02T08:48:13.942533+00:00",
         "error": null
       }
     }
